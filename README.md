@@ -4,7 +4,7 @@ A smart Point of Sale (POS) system for F&B businesses with AI-powered upsell sug
 ## UI Preview
 
 ![OrderUp POS UI](./pos1.png)
-
+![OrderUp POS UI](./pos2.png)
 ## Features
 - Take orders by table number
 - Menu display split by Food and Drinks
