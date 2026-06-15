@@ -1,6 +1,9 @@
 # OrderUp POS System
 
 A smart Point of Sale (POS) system for F&B businesses with AI-powered upsell suggestions.
+## UI Preview
+
+![OrderUp POS UI](./pos1.png)
 
 ## Features
 - Take orders by table number
@@ -13,7 +16,7 @@ A smart Point of Sale (POS) system for F&B businesses with AI-powered upsell sug
 - Frontend: React + Vite
 - Backend: Node.js + Express
 - Database: MySQL (MariaDB)
-- AI: Anthropic Claude API
+- AI: OPENAI API
 
 ## Setup Instructions
 
@@ -40,3 +43,5 @@ ANTHROPIC_API_KEY=your_key_here
 - Low stock alerts
 - Printer integration for kitchen tickets
 - Customer loyalty points system
+
+- 
