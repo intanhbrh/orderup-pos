@@ -37,11 +37,4 @@ npm run dev
 Create backend/.env and add:
 OPENAI_API_KEY=your_key_here
 
-## What I'd Build Next
-- Payment processing and bill splitting
-- Daily sales dashboard and reports
-- Low stock alerts
-- Printer integration for kitchen tickets
-- Customer loyalty points system
 
-- 
