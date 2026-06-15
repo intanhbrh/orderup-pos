@@ -35,7 +35,7 @@ npm run dev
 
 ## Environment Variables
 Create backend/.env and add:
-ANTHROPIC_API_KEY=your_key_here
+OPENAI_API_KEY=your_key_here
 
 ## What I'd Build Next
 - Payment processing and bill splitting
